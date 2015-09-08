@@ -20,10 +20,6 @@ Project requirements:
 
 * Access to a Xen hypervisor. We can install it on our own computers; alternatively, we can ask the Trottier help desk to install it on the third floor machines.
 
-* Meeting rooms. Those on the third and fifth floor of Trottier will do nicely.
-
-* Workspaces for pair programming. Again, the third and fifth floor of Trottier have suitable installations.
-
 Project abstract:
 
 More than a mere buzzword, cloud computing is redefining the practice of software development. Fewer and fewer software companies and IT departments choose to maintain on-premises server hardware; server administrators instead opt to rent server infrastructure from cloud computing providers such as Amazon or Microsoft.
