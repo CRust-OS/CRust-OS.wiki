@@ -18,5 +18,19 @@ Group meetings and meetings with advisor(s): **To be discussed with Mahesh.** Te
 
 Project requirements: **To be discussed**. Since this is a pure software project, we do not require any particular equipment; however, we will need spaces for pair programming and design discussions.
 
-Project abstract: **TODO**
+Project abstract: **TODO. Here's a skeleton.**
 
+Overall goal of the project:
+
+TODO
+
+Motivation for the project:
+
+* Scalability in an IaaS world: pay only for what you use, instantly react to surges in traffic.
+* Smaller attack surface: critical for networked, potentially public-facing applications
+* Performance: reduce costs by moving security checks to compile-time.
+* Trends in computing: move towards microservices, containers, cloud computing, stateless computing, etc.
+
+Expected outcome: 
+
+A unikernel running on Xen capable of running a useful subset of Rust application code.
