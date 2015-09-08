@@ -4,7 +4,7 @@
 
 * Review and submit project proposal.
 
-* Figure out MiniOS license.
+* ~~Figure out MiniOS license.~~
 > Certain files in this directory are licensed by the GNU
 > General Public License version 2 (GPLv2). By default these
 > files are not built and linked into MiniOs. Enabling them
