@@ -1,0 +1,1 @@
+AWS supports custom operating systems through "Amazon Kernel Images" (AKIs). Those are loaded by PVGrub; accordingly, they need to implement the Multiboot specification.
