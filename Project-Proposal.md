@@ -20,7 +20,7 @@ Project requirements: **To be discussed**. Since this is a pure software project
 
 Project abstract:
 
-More than a mere buzzword, cloud computing is redefining the practice of software development. Fewer and fewer software companies and IT departments choose to maintain on-premises server hardware, and instead opt to rent server infrastructure from cloud computing providers such as Amazon or Microsoft.
+More than a mere buzzword, cloud computing is redefining the practice of software development. Fewer and fewer software companies and IT departments choose to maintain on-premises server hardware; server administrators instead opt to rent server infrastructure from cloud computing providers such as Amazon or Microsoft.
 
 Much of the value of rented infrastructure derives from the idealized interface it offers to developers and administrators. On-premises systems require all sorts of gymnastics, from hardware diagnostics to in-place software updates, that systems administrators hope to avoid by hosting their infrastructure in the cloud. Unfortunately, current server operating systems were not designed for this model. Many of the features they bundle are at best useless in a cloud setting, and at worst expensive, slow and insecure.
 
