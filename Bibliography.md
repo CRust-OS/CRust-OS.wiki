@@ -3,3 +3,7 @@
 [Xen 3.3 Feature: Stub Domains](https://blog.xenproject.org/2008/08/28/xen-33-feature-stub-domains/)
 
 [Stub Domains: A Step Towards Dom0 Disaggregation (slides)](http://www-archive.xenproject.org/files/xensummitboston08/SamThibault_XenSummit.pdf)
+
+[Use Your Own Kernel with Amazon EC2](https://aws.amazon.com/blogs/aws/use-your-own-kernel-with-amazon-ec2/)
+
+[PV-GRUB](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/UserProvidedKernels.html)
