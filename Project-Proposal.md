@@ -6,7 +6,7 @@ Group members:
 |-----------------------|-------------|-------------------------------------|----------|
 | Carl Patenaude Poulin | 260482798   | carl.patenaudepoulin@mail.mcgill.ca | ECSE-456 |
 | Scott Cooper          | 260503452   | scott.cooper2@mail.mcgill.ca        | ECSE-456 |
-| Jit Kanetkar          |             |                                     | ECSE-456 |
+| Jit Kanetkar          | 260504913   | satyajit.kanetkar@mail.mcgill.ca    | ECSE-456 |
 
 Project	supervisor(s): Associate Professor Muthucumaru Maheswaran (hereafter "[Professor] Mahesh"), McGill University, Department of Electrical and Computer Engineering.
 
