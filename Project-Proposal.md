@@ -16,7 +16,7 @@ Non-disclosure agreement: none required.
 
 Group meetings and meetings with advisor(s): **To be discussed with Mahesh.** Tentative: scrum-style development, with 2-3 meetings per 2-week sprint.
 
-Project requirements: **To be discussed**. Since this is a pure software project, we do not require any particular equipment; however, we will need spaces for pair programming and design discussions. This will mostly likely occur in reserved rooms in Trottier 3rd/5th floor rooms.
+Project requirements: **To be discussed**. Since this is a pure software project, we do not require any particular equipment; however, we will need spaces for pair programming and design discussions. This will mostly likely occur in reserved rooms in Trottier 3rd/5th floor.
 
 Project abstract:
 
