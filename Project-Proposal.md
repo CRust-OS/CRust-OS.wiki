@@ -18,19 +18,16 @@ Group meetings and meetings with advisor(s): **To be discussed with Mahesh.** Te
 
 Project requirements: **To be discussed**. Since this is a pure software project, we do not require any particular equipment; however, we will need spaces for pair programming and design discussions. This will mostly likely occur in reserved rooms in Trottier 3rd/5th floor rooms.
 
-Project abstract: **TODO. Here's a skeleton.**
+Project abstract:
 
-Overall goal of the project:
+More than a mere buzzword, cloud computing is redefining the practice of software development. Fewer and fewer software companies and IT departments choose to maintain on-premises server hardware, and instead opt to rent server infrastructure from cloud computing providers such as Amazon or Microsoft.
 
-TODO
+Much of the value of rented infrastructure derives from the idealized interface it offers to developers and administrators. On-premises systems require all sorts of gymnastics, from hardware diagnostics to in-place software updates, that systems administrators hope to avoid by hosting their infrastructure in the cloud. Unfortunately, current server operating systems were not designed for this model. Many of the features they bundle are at best useless in a cloud setting, and at worst expensive, slow and insecure.
 
-Motivation for the project:
+Our proposed alternative is the design of a cloud-based operating system kernel, also known as a unikernel or library operating system. A unikernel consists of the bare minimum required to run an application as a virtual server in the cloud; it does away with almost all of the features traditionally associated with server operating systems, resulting in startup times, storage requirements and an attack surface potentially reduced by orders of magnitude.
 
-* Scalability in an IaaS world: pay only for what you use, instantly react to surges in traffic.
-* Smaller attack surface: critical for networked, potentially public-facing applications
-* Performance: reduce costs by moving security checks to compile-time.
-* Trends in computing: move towards microservices, containers, cloud computing, stateless computing, etc.
+We settled on the Rust programming language for the implementation of this kernel. Rust is a systems language with a security twist: through the use of a substructural type system, it catches at compile-time large classes of programmer errors such as null pointer dereferences and use-after-free bugs. We believe that this makes Rust the best choice for security-critical, high-performance software development.
 
-Expected outcome: 
+We selected the Xen hypervisor as a cloud platform for our unikernel to run on; it has extensive documentation and industry adoption. In particular, it is the workhorse of the juggernaut Amazon Web Services.
 
-A unikernel running on Xen capable of running a useful subset of Rust application code.
+At the end of this project, we expect to deliver a unikernel running on the Xen hypervisor capable of running a useful subset of Rust application code.
