@@ -1,4 +1,4 @@
-Project title: Unikernel.rs
+Project title: CRust-OS
 
 Group members:
 
