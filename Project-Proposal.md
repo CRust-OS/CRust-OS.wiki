@@ -10,7 +10,7 @@ Group members:
 
 Project	supervisor(s): Associate Professor Muthucumaru Maheswaran (hereafter "[Professor] Mahesh"), McGill University, Department of Electrical and Computer Engineering.
 
-Intellectual property: **To be discussed with Mahesh.** Tentative: MIT license/public domain.
+Intellectual property: The product is to be released under the MIT license.
 
 Non-disclosure agreement: none required.
 
