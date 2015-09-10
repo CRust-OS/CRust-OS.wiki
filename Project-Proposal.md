@@ -14,7 +14,7 @@ Intellectual property: The product is to be released under the MIT license.
 
 Non-disclosure agreement: none required.
 
-Group meetings and meetings with advisor(s): Tentative: Scrum-style development. Meeting with Mahesh every two weeks for sprint planning and progress reports. Group meetings twice a week.
+Group meetings and meetings with advisor(s): Scrum-style development. Meeting with Mahesh every two weeks for sprint planning and progress reports. Group meetings twice a week.
 
 Project requirements:
 
