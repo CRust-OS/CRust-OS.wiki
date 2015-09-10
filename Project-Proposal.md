@@ -26,7 +26,7 @@ Associate Professor Muthucumaru Maheswaran (hereafter "[Professor] Mahesh"), McG
 * Twice a week: group meeting.
 
 #Project requirements
-* no additional requirements
+* A physical server for running Xen. A virtual machine won't do, because hypervisors like Xen require hardware features which aren't available inside of virtual machines.
 
 #Project abstract
 
