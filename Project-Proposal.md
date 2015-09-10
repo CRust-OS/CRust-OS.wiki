@@ -16,9 +16,9 @@
 
 **Group meetings and meetings with advisor(s):** Scrum-style development, with two-week sprints starting on September 13.
 
-* Meeting with Mahesh every two weeks for sprint planning and progress reports.
+* Every two weeks: Meeting with Mahesh for sprint planning and progress reports.
 
-* Group meetings twice a week.
+* Twice a week: group meeting.
 
 **Project requirements:** None.
 
