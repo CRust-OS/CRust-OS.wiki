@@ -1,6 +1,6 @@
-Project title: CRust-OS
+**Project title:** CRust-OS
 
-Group members:
+**Group members:**
 
 | Full name             | Student ID# | E-mail address                      | Course   |
 |-----------------------|-------------|-------------------------------------|----------|
@@ -8,19 +8,17 @@ Group members:
 | Scott Cooper          | 260503452   | scott.cooper2@mail.mcgill.ca        | ECSE-456 |
 | Jit Kanetkar          | 260504913   | satyajit.kanetkar@mail.mcgill.ca    | ECSE-456 |
 
-Project	supervisor(s): Associate Professor Muthucumaru Maheswaran (hereafter "[Professor] Mahesh"), McGill University, Department of Electrical and Computer Engineering.
+**Project supervisor(s):** Associate Professor Muthucumaru Maheswaran (hereafter "[Professor] Mahesh"), McGill University, Department of Electrical and Computer Engineering.
 
-Intellectual property: The product is to be released under the MIT license.
+**Intellectual property:** The product is to be released under the MIT license.
 
-Non-disclosure agreement: none required.
+**Non-disclosure agreement:** none required.
 
-Group meetings and meetings with advisor(s): Scrum-style development. Meeting with Mahesh every two weeks for sprint planning and progress reports. Group meetings twice a week.
+**Group meetings and meetings with advisor(s):** Scrum-style development. Meeting with Mahesh every two weeks for sprint planning and progress reports. Group meetings twice a week.
 
-Project requirements:
+**Project requirements:** None.
 
-* Access to a Xen hypervisor. We can install it on our own computers; alternatively, we can ask the Trottier help desk to install it on the third floor machines.
-
-Project abstract:
+**Project abstract:**
 
 More than a mere buzzword, cloud computing is redefining the practice of software development. Fewer and fewer software companies and IT departments choose to maintain on-premises server hardware; server administrators instead opt to rent server infrastructure from cloud computing providers such as Amazon or Microsoft.
 
