@@ -16,7 +16,7 @@ Associate Professor Muthucumaru Maheswaran (hereafter "[Professor] Mahesh"), McG
 * The product is to be released under the MIT license.
 
 #Non-disclosure agreement 
-* none required
+* None required.
 
 #Group meetings and meetings with advisor(s)
 * Scrum-style development, with two-week sprints starting on September 13.
