@@ -4,4 +4,4 @@
 
 * ~~Review and submit project proposal.~~
 
-* ~~Figure out MiniOS license.~~ BSD 2-clause, plus optional GPLv2 features which we won't use.
+* ~~Figure out MiniOS license.~~ BSD 2-clause, plus optional GPLv2 features which we (probably?) won't use.
