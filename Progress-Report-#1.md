@@ -30,7 +30,23 @@ Meeting to continue discussing the integration of Rust without libstd into Mini-
 Continued discussion about integration of Rust's standard library into Mini-OS, and possible ways to create a fully static executable with Rusts standard library. Discussion about issues with Mini-OS' custom linker script.
 
 #Project Readings
-**TODO**
+##Unikernels
+[Unikernels: Rise of the Virtual Library Operating System] (https://queue.acm.org/detail.cfm?id=2566628)
+[After Docker:
+Unikernels and Immutable Infrastructure](https://medium.com/@darrenrush/after-docker-unikernels-and-immutable-infrastructure-93d5a91c849e)
+[Unikernels For Everyone](http://amirchaudhry.com/unikernels-for-everyone/)
+
+##To Read
+[Xen Blog](https://blog.xenproject.org/tag/unikernels/)
+[Deploying real-world software today as unikernels on Xen](http://events.linuxfoundation.org/sites/events/files/slides/xdps15-talk-final_0.pdf)
+##Xen
+[Mini-OS-DevNotes](http://wiki.xenproject.org/wiki/Mini-OS-DevNotes)
+
+[How to run Redis natively on Xen](http://bleikertz.com/blog/redis-native-xen.html)
+
+[Xen 3.3 Feature: Stub Domains](https://blog.xenproject.org/2008/08/28/xen-33-feature-stub-domains/)
+
+[Stub Domains: A Step Towards Dom0 Disaggregation (slides)](http://www-archive.xenproject.org/files/xensummitboston08/SamThibault_XenSummit.pdf)
 
 #Recent Progress
 As of the writing of this report, we have successfully run Rust code on Mini-OS. The sample program we used performs addition, heap allocation, and utilizes various features of Rust's libcore. We have not been able to run Rust's standard library libstd, due to issues with linking native libraries into Mini-OS. This issue is being approached from multiple angles. Libstd is comprised of various, smaller libraries, and as such, we are working to individually include each of these libraries, in an effort to determine which of the libraries is causing the issue. In addition, we are attempting to use an alternative libc `musl`, to determine if the issue is the GNU libc, glibc.
