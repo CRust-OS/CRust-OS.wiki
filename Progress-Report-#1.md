@@ -41,8 +41,8 @@ As of the writing of this report, we have successfully run Rust code on Mini-OS.
 **TODO**
 
 #Group Work Report
-|       Team Member     | Course Load (Credits) | Percentage of Work |
-|-----------------------|-----------------------|--------------------|
-| Carl Patenaude Poulin |                       |                    |
-| Scott Cooper          | 15                    |                    |
-| Jit Kanetkar          |                       |                    |
+**Scott Cooper**: 15 Credits<br>
+**Jit Kanetkar**: 15 Credits<br>
+**Carl Patenaude Poulin**: 12 Credits<br>
+
+Both Jit and Scott spent approximately the same amount of time working to get libcore and libstd running on Mini-OS via alternative ways. Carl took care of documentation and spent that time setting up Xen on his machine.
