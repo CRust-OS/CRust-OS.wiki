@@ -56,7 +56,7 @@ We are planning to look at two major projects, MirageOS and Rump. Both of these 
 #Future Plans
 Our main focus for the next few weeks is on getting libstd to work properly with Xen. We will be taking a two pronged approach to this, with Scott trying to get the full libstd to work while Jit will try getting libcollections, a data structure library, to work. Carl will be peer programming with Jit and Scott. Additionally, Carl will continue talking with McGill IT to get an Ubuntu server with Xen, in order to have a stable testing environment. 
 
-If more libraries aren't after the next 2 weeks, we will start to develop our OS without standard library support. While this will hinder the actual useability, it will allow us to start development, and would be reusable if we manage to get libstd working at a later date. 
+If we are unable to use more libraries after the next 2 weeks, we will start to develop our OS without standard library support. While this will hinder the actual useability, it will allow us to start development, and would be reusable if we manage to get libstd working at a later date. 
 
 #Group Work Report
 **Scott Cooper**: 15 Credits<br>
