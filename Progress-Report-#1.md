@@ -35,10 +35,12 @@ Continued discussion about integration of Rust's standard library into Mini-OS, 
 #Recent Progress
 As of the writing of this report, we have successfully run Rust code on Mini-OS. The sample program we used performs addition, heap allocation, and utilizes various features of Rust's libcore. We have not been able to run Rust's standard library libstd, due to issues with linking native libraries into Mini-OS. This issue is being approached from multiple angles. Libstd is comprised of various, smaller libraries, and as such, we are working to individually include each of these libraries, in an effort to determine which of the libraries is causing the issue. In addition, we are attempting to use an alternative libc `musl`, to determine if the issue is the GNU libc, glibc.
 
-**TODO** Read over, add stuff
+We are planning to look at two major projects, MirageOS and Rump. Both of these projects used Mini-OS, and likely ran into similar issues to us. Additionally, we are planning to start using Peer Programming.
 
 #Future Plans
-**TODO**
+Our main focus for the next few weeks is on getting libstd to work properly with Xen. We will be taking a two pronged approach to this, with Scott trying to get the full libstd to work while Jit will try getting libcollections, a data structure library, to work. Carl will be peer programming with Jit and Scott. Additionally, Carl will continue talking with McGill IT to get an Ubuntu server with Xen, in order to have a stable testing environment. 
+
+If more libraries aren't after the next 2 weeks, we will start to develop our OS without standard library support. While this will hinder the actual useability, it will allow us to start development, and would be reusable if we manage to get libstd working at a later date. 
 
 #Group Work Report
 **Scott Cooper**: 15 Credits<br>
