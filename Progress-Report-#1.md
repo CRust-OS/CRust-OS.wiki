@@ -28,3 +28,21 @@ Meeting to continue discussing the integration of Rust without libstd into Mini-
 
 **Fri, September 25**<br>
 Continued discussion about integration of Rust's standard library into Mini-OS, and possible ways to create a fully static executable with Rusts standard library. Discussion about issues with Mini-OS' custom linker script.
+
+#Project Readings
+**TODO**
+
+#Recent Progress
+As of the writing of this report, we have successfully run Rust code on Mini-OS. The sample program we used performs addition, heap allocation, and utilizes various features of Rust's libcore. We have not been able to run Rust's standard library libstd, due to issues with linking native libraries into Mini-OS. This issue is being approached from multiple angles. Libstd is comprised of various, smaller libraries, and as such, we are working to individually include each of these libraries, in an effort to determine which of the libraries is causing the issue. In addition, we are attempting to use an alternative libc `musl`, to determine if the issue is the GNU libc, glibc.
+
+**TODO** Read over, add stuff
+
+#Future Plans
+**TODO**
+
+#Group Work Report
+|       Team Member     | Course Load (Credits) | Percentage of Work |
+|-----------------------|-----------------------|--------------------|
+| Carl Patenaude Poulin |                       |                    |
+| Scott Cooper          | 15                    |                    |
+| Jit Kanetkar          |                       |                    |
