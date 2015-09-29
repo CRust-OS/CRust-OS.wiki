@@ -54,13 +54,13 @@ As of the writing of this report, we have successfully run Rust code on Mini-OS.
 We are planning to look at two major projects, MirageOS and Rump. Both of these projects used Mini-OS, and likely ran into similar issues to us. Additionally, we are planning to start using Peer Programming.
 
 #Future Plans
-Our main focus for the next few weeks is on getting libstd to work properly with Xen. We will be taking a two pronged approach to this, with Scott trying to get the full libstd to work while Jit will try getting libcollections, a data structure library, to work. Carl will be peer programming with Jit and Scott. Additionally, Carl will continue talking with McGill IT to get an Ubuntu server with Xen, in order to have a stable testing environment. 
+Our main focus for the next few weeks is on getting libstd to work properly with Xen. We will be taking a two pronged approach to this, with Scott and Carl trying to get the full libstd to work while Jit will try getting libcollections, a data structure library, to work. We will be trying to use Newlib instead of glibc as our C standard library. Newlib is supported by Mini-OS and will hopefully ease the processes of getting the Rust standard library working. Additionally, Carl will continue talking with McGill IT to get an Ubuntu server with Xen, in order to have a stable testing environment. 
 
 If we are unable to use more libraries after the next 2 weeks, we will start to develop our OS without standard library support. While this will hinder the actual useability, it will allow us to start development, and would be reusable if we manage to get libstd working at a later date. 
 
 #Group Work Report
-**Scott Cooper**: 15 Credits<br>
-**Jit Kanetkar**: 15 Credits<br>
-**Carl Patenaude Poulin**: 12 Credits<br>
+**Scott Cooper**: 3 Credits<br>
+**Jit Kanetkar**: 3 Credits<br>
+**Carl Patenaude Poulin**: 3 Credits<br>
 
 Both Jit and Scott spent approximately the same amount of time working to get libcore and libstd running on Mini-OS via alternative ways. Carl took care of documentation and spent that time setting up Xen on his machine.
