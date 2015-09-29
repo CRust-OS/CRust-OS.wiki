@@ -55,7 +55,7 @@ We are planning to look at two major projects, MirageOS and Rump. Both of these 
 
 #Future Plans
 Our main focus for the next few weeks is on getting libstd to work properly with Xen. There is difficulty because Mini-OS is expecting the Newlib C library while Rust uses the GNU C Library. 
-We will be taking a three pronged approach to this, with Scott full libstd to work with newlibc while Jit will try getting libcollections, a data structure library, to work. Meanwhile, Carl will be modifying Mini-OS to work with glibc. 
+We will be taking a three pronged approach to this, with Scott working to get full libstd to work with newlibc while Jit will try getting libcollections, a data structure library, to work. Meanwhile, Carl will be modifying Mini-OS to work with glibc. 
 
 If we are unable to use more libraries after the next 2 weeks, we will start to develop our OS without standard library support. While this will hinder the actual useability, it will allow us to start development, and would be reusable if we manage to get libstd working at a later date. 
 
