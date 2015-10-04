@@ -1,0 +1,3 @@
+For our Design Project, we are making a Unikernel Operating System. The principle behind this, allows a webapp to be deployed on a cloud service provider as an operating system. This allows for increased Safety, due to a lower surface area, and Scalability, by enabling new instances to be run very quickly.
+
+We are building off of emulated Hardware using the Xen Hypervisor using the Systems Programming Language Rust. In order to build our HTTP library, we will be using a minimal subset of Rusts features to simplify integration with our Design Project and allow the portability our library to embedded systems.
