@@ -1,5 +1,12 @@
-For our Design Project, we are making a Unikernel Operating System. A Unikernel OS allows a webapp to be deployed on a cloud service provider as an operating system. This allows for increased Safety, due to a lower surface area, and Scalability, by enabling new instances to be run very quickly.
+#Sending TCP Structured Data as a Byte Stream
+##Problem 
+For our Design Project, we are making a Unikernel Operating System. A Unikernel OS allows a webapp to be deployed on a cloud service provider as an operating system. This allows for increased Safety, due to a lower surface area, and Scalability, by enabling new instances to be run very quickly.  
+As our project is further developed, we'll need to integrate it with the actual internet. Many standard network utilities (eg. telnet) rely on TCP, and this project will allow us to eventually use these utilities to test our Unikernel. 
 
-We are building off of emulated Hardware using the Xen Hypervisor using the Systems Programming Language Rust. While Rust does currently have some HTTP libraries, they use Rust's standard library, requiring runtime dependencies which we can't work with on Xen nicely. In order to build our HTTP library, we will be using a minimal subset of Rusts standard library to simplify integration with our Design Project and allow the portability our library to embedded systems.
+##Methodology
+We are building our Operating System in Rust, an up and coming systems programming language, and will continue to use Rust for our Project. By focusing on the TCP section in our Textbook, we'll be able to actually implement our project
 
-We can then work on modifying the OS for our Design Project to work with our HTTP Library. This will allow us to continue with our HTTP Library, even if we run into hurdles in our Design Project
+##Testing
+Rust includes a good Unit Testing and Integration toolkit, which we'll throughout the development process. Finally, we'll demo our actual communication system by sending data across two terminals, on the same computer.
+
+##Workload
