@@ -10,7 +10,7 @@ The TCP/IP network stack is the backbone of modern networking. Thanks to feature
 
 Over the next semester, we will implement a high-performance library for encoding and decoding TCP packets. We will use formal methods to show that our implementation is free of certain classes of bugs common in unmanaged software, such as data races and resource leaks.
 
-Our goal is to include this 
+Our goal is to include this in our engineering senior project, a library operating system kernel.
 
 ##Methodology
 
