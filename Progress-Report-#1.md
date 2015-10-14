@@ -10,23 +10,23 @@ Associate Professor Muthucumaru Maheswaran (hereafter "[Professor] Mahesh"), McG
 
 # Meetings
 ## Meetings With Professor
-**Fri, September 4**<br>
+**Fri, September 4**  
 Meeting with Prof. Mahesh to discuss the plan for the project. This included possible alternatives to the original proposal, in addition to future plans.
 
 ## Group Meetings
-**Wed, September 9**<br>
+**Wed, September 9**  
 Group meeting to discuss project name, and establish more concrete details for the proposal. 
 
-**Wed, September 16**<br>
+**Wed, September 16**  
 Group meeting to discuss whether a Xen server is necessary for the project, as well as the structure of the Github repository code will be hosted on. 
 
-**Fri, September 19**<br>
+**Fri, September 19**  
 Discussion about issues encountered so far while configuring Xen on personal machines, and ideas about how to solve these issues. For those with Xen configured, discussion of running Mini-OS, and integrating Rust without the shared library into Mini-OS.
 
-**Wed, September 23**<br>
+**Wed, September 23**  
 Meeting to continue discussing the integration of Rust without libstd into Mini-OS, including linking static `libm` and `libc` into Mini-OS. Discussion of ideas to overcome obstacles with Rust's standard library  requiring a shared library, while Xen requires a completely static executable.
 
-**Fri, September 25**<br>
+**Fri, September 25**  
 Continued discussion about integration of Rust's standard library into Mini-OS, and possible ways to create a fully static executable with Rusts standard library. Discussion about issues with Mini-OS' custom linker script.
 
 #Project Readings
@@ -60,8 +60,8 @@ We will be taking a three pronged approach to this, with Scott working to get fu
 If we are unable to use more libraries after the next 2 weeks, we will start to develop our OS without standard library support. While this will hinder the actual useability, it will allow us to start development, and would be reusable if we manage to get libstd working at a later date. 
 
 #Group Work Report
-**Scott Cooper**: 3 Credits<br>
-**Jit Kanetkar**: 3 Credits<br>
-**Carl Patenaude Poulin**: 3 Credits<br>
+**Scott Cooper**: 3 Credits  
+**Jit Kanetkar**: 3 Credits  
+**Carl Patenaude Poulin**: 3 Credits  
 
 Both Jit and Scott spent approximately the same amount of time working to get libcore and libstd running on Mini-OS via alternative ways. Carl took care of documentation and spent that time setting up Xen on his machine.
