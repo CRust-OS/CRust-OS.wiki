@@ -31,8 +31,10 @@ Met to discuss the future of our project. We looked at [zinc.rs](www.github.com/
 **Tue, October 20**  
 Having explored more into Zinc, we concluded that we would run into many of the same issues we have with Xen. However, we will be building directly off Xen instead of MiniOS. By using more of our own code, we will skip the tediousness of integrating with other systems. Also, we plan to start pair programming, with three sessions between all of us.
 
-**Tue, October 24**  
+**Sat, October 24**  
 We met briefly in order to discuss issues we had started to encounter. We are currently trying to get Xen to boot an [ELF file](https://en.wikipedia.org/wiki/Executable_and_Linkable_Format).
+
+**Tue, October 27**  
 
 #Project Readings
 ##Unikernels
@@ -59,7 +61,7 @@ Unikernels and Immutable Infrastructure](https://medium.com/@darrenrush/after-do
 [The Red Hat newlib C Library](https://sourceware.org/newlib/libc.html)
 
 #Recent Progress  
-We decided to base off Xen's ABI opposed to Zinc or Mini-OS. This involves writing x86 Assembly, which we aren't overly familiar with. 
+We decided to base off Xen's ABI opposed to Zinc or Mini-OS. This involves writing x86 Assembly, which we aren't overly familiar with. So far, we have got.....TODO
 
 #Future Plans
 We have set a goal to have a "Hello World" kernel by the end of the semester. This would entail calling our code to load the Crust kernel and then print "Hello World" to the console. This hello world will be printed in either Rust or Assembly, depending on our progress, and would demonstrate our ability to make hypercalls. Once we have hypercalls working, we would be able to implement a set of system calls (like `sbrk()`) and be able to start writing our Operating System.
