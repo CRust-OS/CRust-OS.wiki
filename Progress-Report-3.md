@@ -10,15 +10,12 @@ Associate Professor Muthucumaru Maheswaran (maheswar@cs.mcgill.ca)  (hereafter "
 
 # Meetings
 ## Meetings With Professor
-**Tue, September 29**  
-In this meeting with Professor Mahesh, we discussed the current state of the project; that we had Rust libcore running, however we were unable to run any other libraries. In addition, Professor Mahesh was able to allow us access to a lab machine running Xen.
-
 **Tue, Oct 13**  
 This week, we discussed our progress, which included libcollections, the Rust Data Structures library working on Xen and starting to work on system calls and porting a libc. However, we are having a hard time with Xen and MiniOS and are considering changing our path. We will either scrap MiniOS and build directly on Xen, or continue our idea of a Library Operating System, but target ARM instead of Xen. Additionally, we are moving our meeting times to be on Tuesdays where our progress reports are not due.
 
 **Tue, October 20**  
-We continued discussing our future plans. Having explored more into Zinc, we concluded that we would run into many of the same issues we have with Xen. We have decided on building off Xen directly, using MiniOS as a reference implementation. With this, we will build off the hypercall ABI provided by MiniOS.  
-We have set a goal of having a "Hello World" Unikernel running for this semester. 
+We continued discussing our future plans. Having explored more into Zinc, we concluded that we would run into many of the same issues we have with Xen. We have decided on building off Xen directly, using MiniOS as a reference implementation. Next, we will build off the hypercall ABI provided by MiniOS.  
+We also set a goal to have a "Hello World" Unikernel running for this semester. 
 
 ## Group Meetings
 
@@ -64,7 +61,8 @@ Unikernels and Immutable Infrastructure](https://medium.com/@darrenrush/after-do
 We decided to base off Xen's ABI opposed to Zinc or Mini-OS. This involves writing x86 Assembly, which we aren't overly familiar with. So far, we have got.....TODO
 
 #Future Plans
-We have set a goal to have a "Hello World" kernel by the end of the semester. This would entail calling our assembly code to load the Crust kernel and then print "Hello World" to the console. This hello world will be printed in either Rust or Assembly, depending on our progress, and will demonstrate our ability to make hypercalls. Once we have functional hypercalls, we will be able to implement a set of system calls (like `sbrk()`) and be able to start writing our Operating System. Next semester we will work to have critical components of our OS, like Memory Management, a File System and Threading, working properly.
+We have set a goal to have a "Hello World" kernel by the end of the semester. This would entail calling our assembly code to load the Crust kernel and then print "Hello World" to the console. This hello world will be printed in either Rust or Assembly, depending on our progress, and will demonstrate our ability to make hypercalls. Once we have functional hypercalls, we will be able to implement a set of system calls (like `sbrk()`) and be able to start writing our Operating System.  
+Next semester we will work to have critical components of our OS, like Memory Management, a File System and Threading, working properly. After that, we can focus on implementing TCP and improving our Developer API.
 
 #Group Work Report
 **Scott Cooper**: 3 Credits  
