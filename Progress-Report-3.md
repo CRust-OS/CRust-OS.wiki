@@ -64,7 +64,7 @@ Unikernels and Immutable Infrastructure](https://medium.com/@darrenrush/after-do
 We decided to base off Xen's ABI opposed to Zinc or Mini-OS. This involves writing x86 Assembly, which we aren't overly familiar with. So far, we have got.....TODO
 
 #Future Plans
-We have set a goal to have a "Hello World" kernel by the end of the semester. This would entail calling our code to load the Crust kernel and then print "Hello World" to the console. This hello world will be printed in either Rust or Assembly, depending on our progress, and would demonstrate our ability to make hypercalls. Once we have hypercalls working, we would be able to implement a set of system calls (like `sbrk()`) and be able to start writing our Operating System.
+We have set a goal to have a "Hello World" kernel by the end of the semester. This would entail calling our assembly code to load the Crust kernel and then print "Hello World" to the console. This hello world will be printed in either Rust or Assembly, depending on our progress, and will demonstrate our ability to make hypercalls. Once we have functional hypercalls, we will be able to implement a set of system calls (like `sbrk()`) and be able to start writing our Operating System. Next semester we will work to have critical components of our OS, like Memory Management, a File System and Threading, working properly.
 
 #Group Work Report
 **Scott Cooper**: 3 Credits  
