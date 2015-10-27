@@ -31,8 +31,6 @@ Having explored more into Zinc, we concluded that we would run into many of the 
 **Sat, October 24**  
 We met briefly in order to discuss issues we had started to encounter. We are currently trying to get Xen to boot an [ELF file](https://en.wikipedia.org/wiki/Executable_and_Linkable_Format).
 
-**Tue, October 27**  
-
 #Project Readings
 ##Unikernels
 [Why unikernels might kill containers in five years](http://viethip.com/2015/10/10/why-unikernels-might-kill-containers-in-five-years/)
