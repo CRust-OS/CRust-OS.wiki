@@ -56,11 +56,14 @@ Unikernels and Immutable Infrastructure](https://medium.com/@darrenrush/after-do
 [The Red Hat newlib C Library](https://sourceware.org/newlib/libc.html)
 
 #Recent Progress  
-We decided to base off Xen's ABI opposed to Zinc or Mini-OS. Our big progress this week was making an ELF that Xen could accept. This involved doing a lot of research ([seen on our wiki](https://github.com/CRust-OS/CRust-OS/wiki/Xen-ELF-header)) about how Xen interacts with ELF. We ended up basing our design off a [Xen testing framwork](http://xenbits.xen.org/gitweb/?p=people/andrewcoop/xen-test-framework.git). Once we fixed our ELF and loader scripts, we managed to run Xen, even making a hypercall. However, as we tried to print to console, we ran into issues.
+We decided to base off Xen's ABI opposed to Zinc or Mini-OS. Our big issue this week was making an ELF that Xen could accept. This involved doing a lot of research ([seen on our wiki](https://github.com/CRust-OS/CRust-OS/wiki/Xen-ELF-header)) about how Xen interacts with ELF. We ended up basing our design off a [Xen testing framwork](http://xenbits.xen.org/gitweb/?p=people/andrewcoop/xen-test-framework.git). Once we fixed our ELF and loader scripts, we managed to run Xen, even making a hypercall. However, as we tried to print to console, we ran into issues.
 
+Over the past two weeks, we've went from being unsure about the future of our project to running our code on Xen.
 
 #Future Plans
-We have set a goal to have a "Hello World" kernel by the end of the semester. This would entail calling our assembly code to load the Crust kernel and then print "Hello World" to the console. This hello world will be printed in either Rust or Assembly, depending on our progress, and will demonstrate our ability to make hypercalls. Once we have functional hypercalls, we will be able to implement a set of system calls (like `sbrk()`) and be able to start writing our Operating System.  
+We have set a goal to have a "Hello World" kernel by the end of the semester. This would entail calling our assembly code to load the Crust kernel and then print "Hello World" to the console. This hello world will be printed in either Rust or Assembly, depending on our status, and will demonstrate our ability to make hypercalls. Hopefully, we can implement a set of system calls (like `sbrk()`) and be able to start writing our Operating System.  
+
+While we were very hopeful in the beginning of the semester, our expectations decreased with time. At the last progress report we hoped to have a "hello world" kernel at the end of this semester, and we are on our way to reaching that goal.
 
 #Group Work Report
 **Scott Cooper**: 3 Credits  
