@@ -58,8 +58,7 @@ Unikernels and Immutable Infrastructure](https://medium.com/@darrenrush/after-do
 [The Red Hat newlib C Library](https://sourceware.org/newlib/libc.html)
 
 #Recent Progress  
-We decided to base off Xen's ABI opposed to Zinc or Mini-OS. Our big progress this week was making an ELF that Xen could accept. This involved doing a lot of research ([seen on our wiki](https://github.com/CRust-OS/CRust-OS/wiki/Xen-ELF-header)) about how Xen interacts with ELF. We ended up basing our design off a (Xen testing framwork)[http://xenbits.xen.org/gitweb/?p=people/andrewcoop/xen-test-framework.git]. Once we fixed our ELF and loader scripts, we managed to run Xen, even making a hypercall. However, as we tried to print to console, we ran into issues.
-
+We decided to base off Xen's ABI opposed to Zinc or Mini-OS. Our big progress this week was making an ELF that Xen could accept. This involved doing a lot of research ([seen on our wiki](https://github.com/CRust-OS/CRust-OS/wiki/Xen-ELF-header)) about how Xen interacts with ELF. We ended up basing our design off a [Xen testing framwork](http://xenbits.xen.org/gitweb/?p=people/andrewcoop/xen-test-framework.git). Once we fixed our ELF and loader scripts, we managed to run Xen, even making a hypercall. However, as we tried to print to console, we ran into issues.
 
 
 #Future Plans
