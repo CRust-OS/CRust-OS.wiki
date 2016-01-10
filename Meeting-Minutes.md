@@ -1,6 +1,7 @@
 January 8th, 2016
 =================
-What to work on this semester
+What to work on this semester:
+
 1. Ring Buffer
     - used in Printing
     - also used for Networking and Block devices
