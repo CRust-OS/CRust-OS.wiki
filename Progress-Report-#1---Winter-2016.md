@@ -35,10 +35,43 @@ Unikernels and Immutable Infrastructure](https://medium.com/@darrenrush/after-do
 
 [Stub Domains: A Step Towards Dom0 Disaggregation (slides)](http://www-archive.xenproject.org/files/xensummitboston08/SamThibault_XenSummit.pdf)
 
+###Allocation
+[jemalloc Allocator](http://people.freebsd.org/~jasone/jemalloc/bsdcan2006/jemalloc.pdf)
+[Buddy Allocator Optimizations](http://www.cs.au.dk/~gerth/papers/alcomft-tr-03-3.pdf)
+
 #Recent Progress
+Recently, we got basic memory management working. While our ultimate goal involves a proper "Buddy" allocator,
+we currently have a basic "Watermark" allocator, which can't free memory. This system just keeps track of the
+last allocated slot of memory, and allocates memory at that address while needed. Even with it's limitations,
+this system allowed us to port Rust's `alloc` library, which can allows for types such as `Box` to be used.
 
 #Future Plans
+##Clean Up
+We plan to reorganize our code base in order to make it to be more friendly for later development. This process
+is well on it's way and can be seen in the `reorg` branch. Additionally, we want to use standard Rust tooling
+(ie. Cargo) in order to compile CRust.
 
+##Ring Buffer
+A standard in Xen and lock-free, concurrent programming is a ring buffer. This allows for a read/write queue
+to allow for communication between Xen and CRust. It is critical that we allow our implementation to work 
+properly, in order to ease head aches in the future. We expect the Mini-OS implementation for networking uses
+such a ring buffer, and will try to base our design off it. However, in order to increase code reuse we will
+try to implement our ring buffer in a generic way.
+
+Part of this involves resolving issue #31. We need to set up Grant Tables in order to properly access devices
+via Xen. We think this works, as is demonstrated by console output (9aa599380055115180ef5616f9a28ce9adca1197),
+but we need to ensure this works in other cases
+
+##Device Discovery
+A core feature of a Unikernel Operating System is networking. From our research, we need Device Discovery in
+order for our CRust to start using the network interface provided by Xen. This is reliant on being able to
+actually communicate with the device, which requires a Ring Buffer
+
+##Allocation
+As mentioned above, we ultimately want to use a "Buddy" allocator. We will use the `jemalloc` implementation
+and it's paper as a reference for implementation. The buddy allocator is standard in Unix-based OS, and can be
+seen be seen in `jemalloc` in FreeBSD and Linux. The Buddy System allows for quick partitioning and coalescing,
+making it ideal for our needs.
 
 #Group Work Report
 **Scott Cooper**: 3 Credits  
