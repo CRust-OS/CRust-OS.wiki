@@ -51,10 +51,10 @@ Unikernels and Immutable Infrastructure](https://medium.com/@darrenrush/after-do
 [Buddy Allocator Optimizations](http://www.cs.au.dk/~gerth/papers/alcomft-tr-03-3.pdf)
 
 #Recent Progress
-Recently, we got basic memory management working. While our ultimate goal involves a proper "Buddy" allocator, we currently have a basic "Watermark" allocator, which can't free memory. This system just keeps track of the
+Recently, we have basic memory management working. While our ultimate goal involves a proper "Buddy" allocator, we currently have a basic "Watermark" allocator, which can't free memory. This system just keeps track of the
 last allocated slot of memory, and allocates memory at that address while needed. Even with it's limitations, this system enables us to port Rust's `alloc` library, which can allows for types such as `Box` to be used. (There is also one missing piece for `alloc` support: supporting panics, Rust's equivalent to C++ exceptions.)
 
-We also have console support - both from the "emergency console" and from the guest console.
+We also have console support - both from the "emergency console", which is only accessable from a debug build of Xen, and from the normal guest console. Although this does not include input, this provides the ability to more easily debug our kernel, and to display critical information to the user at runtime. 
 
 We've managed to use Cargo, Rust's official build system, to build our operating system binary. This paves the way to porting existing Rust code to Crust using a simple compiler flag.
 
@@ -63,7 +63,7 @@ We've managed to use Cargo, Rust's official build system, to build our operating
 We plan to reorganize our code base in order to make it to be more friendly for later development.
 
 ##Lock-free ring buffer
-Xen requires inter-domain communication to be performed via a user-provided lock-free ring buffer. We do not believe the reference implementation in Mini-OS to be thread-safe; we might need to provide our own.
+Xen requires inter-domain communication to be performed via a user-provided lock-free ring buffer. We do not believe the reference implementation in Mini-OS to be thread-safe; we might need to provide our own using a different reference.
 
 ##Device discovery
 A core feature of a Unikernel Operating System is networking. From our research, we need Device Discovery in order for our CRust to start using the network interface provided by Xen. This is reliant on being able to actually communicate with the device, which requires a lock-free ring buffer data structure - not at all a simple proposition.
