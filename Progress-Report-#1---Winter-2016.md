@@ -29,9 +29,8 @@ We discussed our progress and future plans.
 
 #Project Readings
 ##Unikernels
-[Unikernels: Rise of the Virtual Library Operating System] (https://queue.acm.org/detail.cfm?id=2566628)
-[After Docker:
-Unikernels and Immutable Infrastructure](https://medium.com/@darrenrush/after-docker-unikernels-and-immutable-infrastructure-93d5a91c849e)
+[Unikernels: Rise of the Virtual Library Operating System](https://queue.acm.org/detail.cfm?id=2566628)
+[After Docker: Unikernels and Immutable Infrastructure](https://medium.com/@darrenrush/after-docker-unikernels-and-immutable-infrastructure-93d5a91c849e)
 [Unikernels For Everyone](http://amirchaudhry.com/unikernels-for-everyone/)
 
 ##To Read
