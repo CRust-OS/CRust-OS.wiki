@@ -34,8 +34,7 @@ We have not met with Professor Mahesh since our midpoint presentation last semes
 [Stub Domains: A Step Towards Dom0 Disaggregation (slides)](http://www-archive.xenproject.org/files/xensummitboston08/SamThibault_XenSummit.pdf)
 
 ###Allocation
-[jemalloc Allocator](http://people.freebsd.org/~jasone/jemalloc/bsdcan2006/jemalloc.pdf)
-[Buddy Allocator Optimizations](http://www.cs.au.dk/~gerth/papers/alcomft-tr-03-3.pdf)
+[dlmalloc Allocator](http://gee.cs.oswego.edu/dl/html/malloc.html)
 
 #Recent Progress
 More progress has been made on memory management - **TODO: JIT ELABORATE**
@@ -53,7 +52,7 @@ Xen requires inter-domain communication to be performed via a user-provided lock
 A core feature of a Unikernel Operating System is networking. From our research, we need Device Discovery in order for our CRust to start using the network interface provided by Xen. This is reliant on being able to actually communicate with the device, which requires a lock-free ring buffer data structure - not at all a simple proposition.
 
 ##Heap allocation
-As mentioned above, we ultimately want to use a "Buddy" allocator. We will use the `jemalloc` implementation and it's paper as a reference for implementation. The buddy allocator is standard in Unix-based OS, and can be seen be seen in `jemalloc` in FreeBSD and Linux. The Buddy System allows for quick partitioning and coalescing, making it ideal for our needs.
+As of last week, we had planned to base our malloc implementation off of `jemalloc`. However, as we started the working, we found that `dlmalloc` would be significantly easier to work with, opposed to a custom implementation. `dlmalloc` allows for customization by modifying compiler flags,  
 
 ##Panic support
 Much existing Rust code uses "panics", Rust's equivalent to C++ exceptions. In particular, heap allocation is done via an interface which requires panic support (in cases when the operating system runs out of memory). We will need to implement support for system primitives such as `_Unwind_Resume` in order to support panics, and thus heap allocation.
