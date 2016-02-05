@@ -54,7 +54,7 @@ Xen requires inter-domain communication to be performed via a user-provided lock
 A core feature of a Unikernel Operating System is networking. From our research, we need Device Discovery in order for our CRust to start using the network interface provided by Xen. This is reliant on being able to actually communicate with the device, which requires a lock-free ring buffer data structure - not at all a simple proposition.
 
 ##Heap allocation
-As of last week, we had planned to base our malloc implementation off of `jemalloc`. However, as we started the working, we found that `dlmalloc` would be significantly easier to work with, opposed to a custom implementation. `dlmalloc` allows for customization by modifying compiler flags,  
+As of last week, we had planned to base our malloc implementation off of `jemalloc`. However, as we started the working, we found that `dlmalloc` would be significantly easier to work with, opposed to a custom implementation. `dlmalloc` allows for customization by modifying compiler flags, making it simple to port to CRust. We have dmalloc working in the basic sense, but page faults after too much memory is allocated. We are currently working to handle page faults in Xen.
 
 ##Panic support
 Much existing Rust code uses "panics", Rust's equivalent to C++ exceptions. In particular, heap allocation is done via an interface which requires panic support (in cases when the operating system runs out of memory). We will need to implement support for system primitives such as `_Unwind_Resume` in order to support panics, and thus heap allocation.
@@ -65,3 +65,4 @@ Much existing Rust code uses "panics", Rust's equivalent to C++ exceptions. In p
 **Carl Patenaude Poulin**: 3 Credits  
 
 - Scott worked on implementing the generic RingBuffer and providing improved support for console IO
+- Jit worked on porting `dlmalloc` to CRust to allow for heap allocation
