@@ -44,6 +44,8 @@ In addition, progress has been made on extending the functionality of the consol
 We have also implemented of a set of generic RingBuffer trait, which allows for abstraction over the specific aspect of Xen that requires the ring buffer. This allows us to both reduce the code base, and increase the ease with which new features can be added to our project. 
 
 #Future Plans
+##Grant Table
+Xen requires Grant Tables for inter-domain communication, including between DomU and Dom0. Grant tables serve as the basis for Block and Network IO, therefore a working Grant Table interface is required. 
 
 ##Lock-free ring buffer
 Xen requires inter-domain communication to be performed via a user-provided lock-free ring buffer. We do not believe the reference implementation in Mini-OS to be thread-safe; we might need to provide our own using a different reference.
