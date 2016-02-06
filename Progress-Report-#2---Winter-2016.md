@@ -14,6 +14,8 @@ We have not met with Professor Mahesh since our midpoint presentation last semes
 
 ## Group Meetings
 ### Thursday February 4th
+We discussed how we were going to implement our ring buffer, particularly on the use of a streaming iterator. In the end, we concluded more research needed to be done on this matter. Additionally, we showed code changes
+to each other, allowing for a knowledge transfer.
 
 #Project Readings
 ##Unikernels
