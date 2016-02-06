@@ -37,7 +37,7 @@ We have not met with Professor Mahesh since our midpoint presentation last semes
 [dlmalloc Allocator](http://gee.cs.oswego.edu/dl/html/malloc.html)
 
 #Recent Progress
-More progress has been made on memory management - **TODO: JIT ELABORATE**
+More progress has been made on memory management. We successfully ported `dlmalloc` to CRust and are able to use `alloc::Box` to both allocate and free memory. However, we encounter page faults after too much memory has been allocated. We think that handling page faults via Xen's API is all that is needed, but more research needs to be done on this matter.
 
 In addition, progress has been made on extending the functionality of the console, making it accessable via a `Writable` object which in turn allows us to use the rust `write!` and `writeln!` macros which provides build-int support for format strings. 
 
