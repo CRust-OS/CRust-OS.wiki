@@ -1,0 +1,2 @@
+[X86 Paravirtualised Memory Management](http://wiki.xen.org/wiki/X86_Paravirtualised_Memory_Management#Introduction)
+[The Definitive Guide to Xen](https://play.google.com/books/reader?printsec=frontcover&output=reader&id=ePLQOOQA9ysC&pg=GBS.PT163)
