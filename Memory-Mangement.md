@@ -31,3 +31,4 @@
 #Mini-OS Memory Allocation
 1. `arch_init_mm` @ [8d84345a](https://github.com/mirage/mini-os/blob/8d84345a20d8a46ea26379c9f19961f6aa3e6e83/arch/x86/mm.c#L887)
     - calls `build_pagetable`, which repeatedly calls `HYPERVISOR_mmu_update`
+2. `map_shared_info` calls `HYPERVISOR_update_va_mapping` once for shared info struct
