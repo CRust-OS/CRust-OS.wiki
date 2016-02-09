@@ -1,2 +1,29 @@
 [X86 Paravirtualised Memory Management](http://wiki.xen.org/wiki/X86_Paravirtualised_Memory_Management#Introduction)  
-[The Definitive Guide to Xen](https://play.google.com/books/reader?printsec=frontcover&output=reader&id=ePLQOOQA9ysC&pg=GBS.PT163)
+[The Definitive Guide to Xen](https://play.google.com/books/reader?printsec=frontcover&output=reader&id=ePLQOOQA9ysC&pg=GBS.PT163)  
+
+#PV MMU Model (Direct Paging)
+
+##Overview
+- `machine addresses` in Xen are the physical addresses in RAM
+- `pseudo-physical addresses` are what a Guest thinks is RAM
+- A `Physical to Machine (P2M)` mapping associates these
+
+- Guest must be aware of P2M mapping
+    - write entries mapping virtual addresses directly to the machine address space by mapping performing the mapping from pseudo physical to machine addresses itself using the P2M as it writes its page tables. This technique is known in Xen as direct paging.
+
+##Page Types
+1. None
+2. LN: Page table at level N
+3. Segment Descriptor: Used as part of global or local descriptor tables
+4. Writable
+
+- Types are only writable when typecount is 0
+- LN Pages can only refer down one level of pages
+
+##Updating Page Tables
+- `HYPERVISOR_mmu_update`
+    - Sets machine address to Page Table Entry
+- `HYPERVISOR_update_va_mapping`
+    - Maps virtual address to a page entry
+
+**I think** we need to use `HYPERVISOR_mmu_update` to get a new page and then use `HYPERVISOR_update_va_mapping` to associate that page with a virtual address
