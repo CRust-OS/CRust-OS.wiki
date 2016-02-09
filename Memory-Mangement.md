@@ -32,3 +32,17 @@
 1. `arch_init_mm` @ [8d84345a](https://github.com/mirage/mini-os/blob/8d84345a20d8a46ea26379c9f19961f6aa3e6e83/arch/x86/mm.c#L887)
     - calls `build_pagetable`, which repeatedly calls `HYPERVISOR_mmu_update`
 2. `map_shared_info` calls `HYPERVISOR_update_va_mapping` once for shared info struct
+
+##Calls to `HYPERVISOR_update_va_mapping`
+
+- **Called in `unmap_frames`, which we won't need**
+    - arch/x86/mm.c:623:            call[i].op = __HYPERVISOR_update_va_mapping;
+    - arch/x86/mm.c:637:            printk("update_va_mapping hypercall failed with rc=%d.\n", ret);
+    - arch/x86/mm.c:645:                printk("update_va_mapping failed for with rc=%d.\n", ret);
+- **Called in `alloc_contig_pages`, which we might need**
+    - arch/x86/mm.c:725:        call[i].op = __HYPERVISOR_update_va_mapping;
+    - arch/x86/mm.c:737:        printk("Odd, update_va_mapping hypercall failed with rc=%d.\n", ret);
+    - arch/x86/mm.c:769:        call[i].op = __HYPERVISOR_update_va_mapping;
+    - arch/x86/mm.c:782:        printk("update_va_mapping hypercall no. 2 failed with rc=%d.\n", ret);
+- **Called in `clear_bootstrap`**
+    - arch/x86/mm.c:807:    if ( (rc = HYPERVISOR_update_va_mapping(0, nullpte, UVMF_INVLPG)) )
