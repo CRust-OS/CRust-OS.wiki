@@ -27,3 +27,7 @@
     - Maps virtual address to a page entry
 
 **I think** we need to use `HYPERVISOR_mmu_update` to get a new page and then use `HYPERVISOR_update_va_mapping` to associate that page with a virtual address. Maybe try [something like this](https://github.com/mirage/mini-os/blob/8d84345a20d8a46ea26379c9f19961f6aa3e6e83/arch/x86/mm.c#L668) to create a bunch of pages and then work on a "proper" solution afterwards
+
+#Mini-OS Memory Allocation
+1. `arch_init_mm` @ [8d84345a](https://github.com/mirage/mini-os/blob/8d84345a20d8a46ea26379c9f19961f6aa3e6e83/arch/x86/mm.c#L887)
+    - calls `build_pagetable`, which repeatedly calls `HYPERVISOR_mmu_update`
