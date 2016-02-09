@@ -35,7 +35,8 @@
 
 ##Calls to `HYPERVISOR_update_va_mapping`
 
-- **Called in `unmap_frames`, which we won't need**
+- **Called in `unmap_frames`, which we won't need.**
+    - *`unmap_frames` is called in `munmap` and `tpm tis` which we won't need
     - arch/x86/mm.c:623:            call[i].op = __HYPERVISOR_update_va_mapping;
     - arch/x86/mm.c:637:            printk("update_va_mapping hypercall failed with rc=%d.\n", ret);
     - arch/x86/mm.c:645:                printk("update_va_mapping failed for with rc=%d.\n", ret);
