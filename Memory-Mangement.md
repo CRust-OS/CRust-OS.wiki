@@ -39,10 +39,10 @@
     - arch/x86/mm.c:623:            call[i].op = __HYPERVISOR_update_va_mapping;
     - arch/x86/mm.c:637:            printk("update_va_mapping hypercall failed with rc=%d.\n", ret);
     - arch/x86/mm.c:645:                printk("update_va_mapping failed for with rc=%d.\n", ret);
-- **Called in `alloc_contig_pages`, which we might need**
+- **Called in `alloc_contig_pages`, which looks useful but never gets called**
     - arch/x86/mm.c:725:        call[i].op = __HYPERVISOR_update_va_mapping;
     - arch/x86/mm.c:737:        printk("Odd, update_va_mapping hypercall failed with rc=%d.\n", ret);
     - arch/x86/mm.c:769:        call[i].op = __HYPERVISOR_update_va_mapping;
     - arch/x86/mm.c:782:        printk("update_va_mapping hypercall no. 2 failed with rc=%d.\n", ret);
-- **Called in `clear_bootstrap`**
+- **Called in `clear_bootstrap` which gets called in `arch_init_mm`**
     - arch/x86/mm.c:807:    if ( (rc = HYPERVISOR_update_va_mapping(0, nullpte, UVMF_INVLPG)) )
