@@ -55,12 +55,6 @@ We will refer to Mini-OS's port of LWIP and the The Definitive Guide's details o
 
 -------------------
 **Old Stuff**
-#Recent Progress
-More progress has been made on memory management. We successfully ported `dlmalloc` to CRust and are able to use `alloc::Box` to both allocate and free memory. However, we encounter page faults after too much memory has been allocated. We think that handling page faults via Xen's API is all that is needed, but more research needs to be done on this matter.
-
-In addition, progress has been made on extending the functionality of the console, making it accessable via a `Writable` object which in turn allows us to use the rust `write!` and `writeln!` macros which provides build-int support for format strings. 
-
-We have also implemented of a set of generic RingBuffer trait, which allows for abstraction over the specific aspect of Xen that requires the ring buffer. This allows us to both reduce the code base, and increase the ease with which new features can be added to our project. 
 
 #Future Plans
 ##Grant Table
