@@ -10,7 +10,7 @@ Associate Professor Muthucumaru Maheswaran (hereafter "[Professor] Mahesh"), McG
 
 # Meetings
 ## Meetings With Advisor
-We met with Professor Mahesh on Tuesday, February 29th. The primary focus of our discussion was the best means by which to handle that Xen does not provide our kernel a contiguous memory space, as we had previously thought. As a result of this meeting, and our discussion within our group, we came to the conclusion that we would need to implement paging for our kernel.
+We met with Professor Mahesh on Tuesday, February 29th. The primary focus of our discussion was the best means by which to handle that Xen does not provide our kernel a contiguous memory space, as we had previously thought. As a result of this meeting, and our discussion within our group, we came to the conclusion that we would need to implement paging for our kernel. We decided that we would simply acquire a lot of pages at boot time, and simply use them as needed, avoiding the complications of real paging.
 
 ## Group Meetings
  **When did we meet** 
@@ -37,8 +37,15 @@ We met with Professor Mahesh on Tuesday, February 29th. The primary focus of our
 [dlmalloc Allocator](http://gee.cs.oswego.edu/dl/html/malloc.html)
 
 #Recent Progress
+This week, we managed to finish our port of `dlmalloc` to CRust. Our previous issue with page faults was fixed by specifically allocating space for the heap in `crust.lds`. Ultimately, we did not follow our plan from our meeting with Professor Mahes, as the explicit allocation of heap space sufficed. We were also able to allocate a large array on the heap and could verify that it was preserving data. With this, we can say that we are allocating memory well.
+
+With Memory Management, we began looking the LWIP "Light Weight Internet Protocol" Library, which we will use to serve network requests. We worked on porting LWIP to Xen, following LWIP documentation and other ports of LWIP. This was similar to our work with `dlmalloc`, as we want to reach symbol parity between LWIP and CRust. Currently, we have almost all of the functionality needed for LWIP, but we need add a `sys_now` function to get the system time in milliseconds.
+
 Progress has been made on implementing grant tables. Although grant tables are not on the critical path at the moment, they are required to implement networking and block IO, and as such are crucial for future development.
 
+#Future Plans
+##Networking
+We will refer to Mini-OS's port of LWIP and the The Definitive Guide's details on Networking and start copying code for networking. This will, however, be dependent on our work on grant tables and device discovery.
 
 -------------------
 **Old Stuff**
@@ -61,6 +68,8 @@ A core feature of a Unikernel Operating System is networking. From our research,
 
 ##Panic support
 Much existing Rust code uses "panics", Rust's equivalent to C++ exceptions. We will need to implement support for system primitives such as `_Unwind_Resume` in order to support panics. However, we are pushing this back after reading [Set Up Rust (for OS development)](http://os.phil-opp.com/set-up-rust.html), which indicates that panics aren't as urgent as we thought. Setting the `-Z no-landing-pads` flag allows us to compile, though with limited data after a panic.
+
+
 
 #Group Work Report
 **Scott Cooper**: 3 Credits  
