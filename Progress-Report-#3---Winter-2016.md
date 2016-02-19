@@ -45,11 +45,11 @@ Progress has been made on implementing grant tables. Although grant tables are n
 
 #Future Plans
 ##Networking
-We will refer to Mini-OS's port of LWIP and the The Definitive Guide's details on Networking and start copying code for networking. This will, however, be dependent on our work on grant tables and device discovery.
+We will refer to Mini-OS's port of LWIP and the The Definitive Guide's details on Networking and start copying code for networking. This will, however, be dependent on our work on grant tables and device discovery. We can see that Mini-OS has a source file `lwip-net.c` which is the connection between LWIP and mini-os's network driver. This will run on top of the virtualized networking interface from Xen to provide us with networking
 
 -------------------
 **Old Stuff**
-
+#Recent Progress
 More progress has been made on memory management. We successfully ported `dlmalloc` to CRust and are able to use `alloc::Box` to both allocate and free memory. However, we encounter page faults after too much memory has been allocated. We think that handling page faults via Xen's API is all that is needed, but more research needs to be done on this matter.
 
 In addition, progress has been made on extending the functionality of the console, making it accessable via a `Writable` object which in turn allows us to use the rust `write!` and `writeln!` macros which provides build-int support for format strings. 
@@ -69,7 +69,7 @@ A core feature of a Unikernel Operating System is networking. From our research,
 ##Panic support
 Much existing Rust code uses "panics", Rust's equivalent to C++ exceptions. We will need to implement support for system primitives such as `_Unwind_Resume` in order to support panics. However, we are pushing this back after reading [Set Up Rust (for OS development)](http://os.phil-opp.com/set-up-rust.html), which indicates that panics aren't as urgent as we thought. Setting the `-Z no-landing-pads` flag allows us to compile, though with limited data after a panic.
 
-
+-------------------
 
 #Group Work Report
 **Scott Cooper**: 3 Credits  
@@ -77,3 +77,5 @@ Much existing Rust code uses "panics", Rust's equivalent to C++ exceptions. We w
 **Carl Patenaude Poulin**: 3 Credits  
 
 - Scott worked on implementing grant table support.
+- Jit finished up Memory Management and began porting LWIP
+- Carl was debugging why gdb crashes Xen and working on device discovery
