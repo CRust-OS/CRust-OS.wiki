@@ -13,7 +13,13 @@ Associate Professor Muthucumaru Maheswaran (hereafter "[Professor] Mahesh"), McG
 We met with Professor Mahesh on Tuesday, February 29th. The primary focus of our discussion was the best means by which to handle that Xen does not provide our kernel a contiguous memory space, as we had previously thought. As a result of this meeting, and our discussion within our group, we came to the conclusion that we would need to implement paging for our kernel. We decided that we would simply acquire a lot of pages at boot time, and simply use them as needed, avoiding the complications of real paging.
 
 ## Group Meetings
- **When did we meet** 
+**9/2/2016**
+In this meeting, we tried to reason why memory management wasn't working. We began to look at our linker script and noticed that we never explicitly allocated space for the heap, which ended up fixing our problem. Additionally, we noticed that our stack was upside, which we as an issue.
+
+Additionally, we began to reassign our tasks. Jit was assigned LWIP integration, and we added "serving a web page" as a target goal on demo day.
+
+**19/2/2016**
+This was a short meeting where we discussed what was worked on over the past week. It is entirely covered by the Recent Progress section.
 
 #Project Readings
 ##Unikernels
