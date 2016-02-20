@@ -16,7 +16,7 @@ We met with Professor Mahesh on Tuesday, February 29th. The primary focus of our
 **9/2/2016**
 In this meeting, we tried to reason why memory management wasn't working. We began to look at our linker script and noticed that we never explicitly allocated space for the heap, which ended up fixing our problem. Additionally, we noticed that our stack was upside, which we as an issue.
 
-Additionally, we began to reassign our tasks. Jit was assigned LWIP integration, and we added "serving a web page" as a target goal on demo day.
+Additionally, we began to assign our tasks for the coming milestones. Jit was assigned LWIP integration, and we added "serving a web page" as a target goal on demo day.
 
 **19/2/2016**
 This was a short meeting where we discussed what was worked on over the past week. It is entirely covered by the Recent Progress section.
@@ -45,29 +45,21 @@ This was a short meeting where we discussed what was worked on over the past wee
 #Recent Progress
 This week, we managed to finish our port of `dlmalloc` to CRust. Our previous issue with page faults was fixed by specifically allocating space for the heap in `crust.lds`. Ultimately, we did not follow our plan from our meeting with Professor Mahes, as the explicit allocation of heap space sufficed. We were also able to allocate a large array on the heap and could verify that it was preserving data. With this, we can say that we are allocating memory well.
 
-With Memory Management, we began looking the LWIP "Light Weight Internet Protocol" Library, which we will use to serve network requests. We worked on porting LWIP to Xen, following LWIP documentation and other ports of LWIP. This was similar to our work with `dlmalloc`, as we want to reach symbol parity between LWIP and CRust. Currently, we have almost all of the functionality needed for LWIP, but we need add a `sys_now` function to get the system time in milliseconds.
+With memory management achieved, we began looking at the LwIP "Light-weight Internet Protocol" Library, which we will use to serve network requests. We worked on porting LwIP to Crust, following LwIP documentation and other ports of LwIP. This was similar to the work we did with porting `dlmalloc`. Currently, we have almost all of the functionality needed for a basic port of LwIP except a system clock driver.
 
-Progress has been made on implementing grant tables. Although grant tables are not on the critical path at the moment, they are required to implement networking and block IO, and as such are crucial for future development.
+Progress has been made on implementing grant tables, which are on the critical path for the next milestone. "Grant tables" are a mechanism for sharing data between guest domains and the hypervisor. They are required to implement networking and support for block devices, and as such are crucial for future development.
 
-#Future Plans
-##Networking
-We will refer to Mini-OS's port of LWIP and the The Definitive Guide's details on Networking and start copying code for networking. This will, however, be dependent on our work on grant tables and device discovery. We can see that Mini-OS has a source file `lwip-net.c` which is the connection between LWIP and mini-os's network driver. This will run on top of the virtualized networking interface from Xen to provide us with networking
-
--------------------
-**Old Stuff**
+We've added support for XenStore, the mechanism by which the hypervisor advertises virtual devices to guest domains. This takes us closer to our goal of serving a web page from Crust.
 
 #Future Plans
-##Grant Table
-More work is required on Grant Tables to fully provide the requisite interface. As stated previously, Grant Tables are needed for network and block IO, and this interface must be completed before networking can begin.
+##LwIP port
+We will refer to Mini-OS's port of LwIP and the The Definitive Guide's details on Networking and start copying code for networking. This will, however, be dependent on our work on grant tables and device discovery. We can see that Mini-OS has a source file `lwip-net.c` which is the connection between LwIP and mini-os's network driver. This will run on top of the virtualized networking interface from Xen to provide us with networking
 
-##Lock-free ring buffer
-Xen requires inter-domain communication to be performed via a user-provided lock-free ring buffer. We do not believe the reference implementation in Mini-OS to be thread-safe; we might need to provide our own using a different reference.
+##Finishing grant table support
+Grant table support is necessary to support block devices and network devices. It's already well under way, and should be completed by the end of the coming iteration.
 
-##Device discovery
-A core feature of a Unikernel Operating System is networking. From our research, we need Device Discovery in order for our CRust to start using the network interface provided by Xen. This is reliant on being able to actually communicate with the device, which requires a lock-free ring buffer data structure - not at all a simple proposition.
-
-##Panic support
-Much existing Rust code uses "panics", Rust's equivalent to C++ exceptions. We will need to implement support for system primitives such as `_Unwind_Resume` in order to support panics. However, we are pushing this back after reading [Set Up Rust (for OS development)](http://os.phil-opp.com/set-up-rust.html), which indicates that panics aren't as urgent as we thought. Setting the `-Z no-landing-pads` flag allows us to compile, though with limited data after a panic.
+##System clock driver
+Time support is necessary to support TCP/IP, and LwIP requires it. An example implementation is described in section 3.4 of *The Definitive Guide to the Xen Hypervisor*.
 
 -------------------
 
@@ -78,4 +70,4 @@ Much existing Rust code uses "panics", Rust's equivalent to C++ exceptions. We w
 
 - Scott worked on implementing grant table support.
 - Jit finished up Memory Management and began porting LWIP
-- Carl was debugging why gdb crashes Xen and working on device discovery
+- Carl was debugging why gdb crashes Xen and implementing XenStore support
