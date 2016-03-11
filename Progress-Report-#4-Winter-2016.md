@@ -47,9 +47,9 @@ Some work was also done on supporting networking. We began porting some Xen spec
 
 #Future Plans
 
-TODO Scott
-- what we demo
-- console input
+Because we will not have networking by the demo date, we are focusing our efforts on having a demo that includes some visual component. We have decided to write a small math interpreter that will run on our library. To this end, there are two tasks we need to accomplish:
+1) Writing the interpreter itself
+2) Enabling the user to input data via the console
 
 -------------------
 
