@@ -13,6 +13,8 @@ Associate Professor Muthucumaru Maheswaran (hereafter "[Professor] Mahesh"), McG
 We scheduled a meeting with Professor Mahes for Tuesday, March 8th 2016 but it was canceled. We will be meeting with him next week.
 
 ## Group Meetings
+**Friday, March 11th**
+We met to discuss what we had done over break and our plans for the presentation. It looks like we won't be able to complete TCP/IP, so we are focusing on making a console calculator application.
 
 #Project Readings
 ##Unikernels
@@ -37,14 +39,15 @@ We scheduled a meeting with Professor Mahes for Tuesday, March 8th 2016 but it w
 
 #Recent Progress
 
-
+TODO Carl
 - shared info page
 - bug fixes
 
+Some work was also done on supporting networking. We began porting some Xen specific networking constructs from Mini-OS and The Definitive Guide. However, all this functionality is reliant on grant tables, and likely won't be used during our demonstration.
 
 #Future Plans
 
-
+TODO Scott
 - what we demo
 - console input
 
